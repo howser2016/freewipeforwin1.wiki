@@ -6,6 +6,8 @@ Free Wipe for Windows Wiki
 
 YOU AND/OR ANYONE ELSE USES THE SOFTWARE ENTIRELY AT YOUR OWN RISK. NEVER UNDER ANY CIRCUMSTANCES CAN THE CREATORS OR ANYONE ELSE BE HELD LIABLE/RESPONSIBLE/ACCOUNTABLE FOR WHAT ANYONE DOES WITH THIS SOFTWARE. 
 
+[LICENSE](https://github.com/howser2016/freewipeforwin1/blob/main/License/License.txt)
+
 # Screenshots
 
 ![1](https://github.com/howser2016/freewipeforwin1/blob/main/Screens/wipe01.png)
