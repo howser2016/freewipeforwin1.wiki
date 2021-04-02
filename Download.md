@@ -1,11 +1,11 @@
 # Download
 If you don't want to compile it all yourself, just download it here:
 
-COMING SOON
+[SETUP.EXE](https://drive.google.com/file/d/1-hWH_wX4BQrqBUMapjeFvc5HKhO1bADj/view?usp=sharing)
 
 If you do want to compile it yourself, the final large files required to compile are here:
 
-COMING SOON
+[LARGE FILES HERE](https://drive.google.com/drive/folders/1wnpApNC_SHvbocss4jdorzZm1qvdPVTw?usp=sharing)
 
 ## Hashes
 
