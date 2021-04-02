@@ -2,9 +2,9 @@ Welcome to the freewipeforwin1 wiki!
 
 Free Wipe for Windows Wiki
 
-[Download the Setup.exe if you do not want to compile it yourself](https://github.com/howser2016/freewipeforwin1/wiki/Download)
+[Download the Setup.exe if you do not want to compile it yourself](https://drive.google.com/file/d/1-hWH_wX4BQrqBUMapjeFvc5HKhO1bADj/view?usp=sharing)
 
-[Download the large files which cannot be stored in Github](https://github.com/howser2016/freewipeforwin1/wiki/Download)
+[Download the large files which cannot be stored in Github](https://drive.google.com/drive/folders/1wnpApNC_SHvbocss4jdorzZm1qvdPVTw?usp=sharing)
 
 # Screenshots
 
