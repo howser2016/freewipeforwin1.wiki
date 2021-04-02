@@ -4,6 +4,8 @@ Free Wipe for Windows Wiki
 
 [Download the large files which cannot be stored in Github](https://drive.google.com/drive/folders/1wnpApNC_SHvbocss4jdorzZm1qvdPVTw?usp=sharing)
 
+YOU AND/OR ANYONE ELSE USES THE SOFTWARE ENTIRELY AT YOUR OWN RISK. NEVER UNDER ANY CIRCUMSTANCES CAN THE CREATORS OR ANYONE ELSE BE HELD LIABLE/RESPONSIBLE/ACCOUNTABLE FOR WHAT ANYONE DOES WITH THIS SOFTWARE. 
+
 # Screenshots
 
 ![1](https://github.com/howser2016/freewipeforwin1/blob/main/Screens/wipe01.png)
