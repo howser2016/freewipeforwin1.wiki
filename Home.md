@@ -1,5 +1,3 @@
-Welcome to the freewipeforwin1 wiki!
-
 Free Wipe for Windows Wiki
 
 [Download the Setup.exe if you do not want to compile it yourself](https://drive.google.com/file/d/1-hWH_wX4BQrqBUMapjeFvc5HKhO1bADj/view?usp=sharing)
