@@ -3,9 +3,11 @@ If you don't want to compile it all yourself, just download it here:
 
 [SETUP.EXE](https://drive.google.com/file/d/1-hWH_wX4BQrqBUMapjeFvc5HKhO1bADj/view?usp=sharing)
 
-If you do want to compile it yourself, the final large files required to compile are here:
+If you do want to compile it yourself, you need these final large files, here:
 
 [LARGE FILES HERE](https://drive.google.com/drive/folders/1wnpApNC_SHvbocss4jdorzZm1qvdPVTw?usp=sharing)
+
+Once you have the large files, return the to the Readme for all instructions on how to compile yourself.
 
 ## Hashes
 
