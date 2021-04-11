@@ -30,4 +30,6 @@ YOU AND/OR ANYONE ELSE USES THE SOFTWARE ENTIRELY AT YOUR/THEIR OWN RISK. NEVER 
 
 ![Wipe Complete](https://github.com/howser2016/freewipeforwin1/blob/main/Screens/wipe_completed.png)
 
+After the wipe completes, you can safely turn off or restart the computer, it will no longer boot as there the drive is wiped!
+
 ![Wiped!](https://github.com/howser2016/freewipeforwin1/blob/main/Screens/wipe11%20After%20Wipe.png)
