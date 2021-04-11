@@ -1,5 +1,9 @@
 Free Wipe for Windows Wiki
 
+**Hundreds of millions of computers still run out dated Windows operating systems.** 
+This free utility will wipe a Windows computer without the user having any technical knowledge. 
+Just Download the .exe, install by double clicking it on the target machine, then restart computer and answer the prompts.
+
 [Download the Setup.exe if you do not want to compile it yourself](https://drive.google.com/file/d/1-hWH_wX4BQrqBUMapjeFvc5HKhO1bADj/view?usp=sharing)
 
 [Download the large files which cannot be stored in Github](https://drive.google.com/drive/folders/1wnpApNC_SHvbocss4jdorzZm1qvdPVTw?usp=sharing)
